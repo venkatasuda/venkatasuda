@@ -1,53 +1,46 @@
 # Venkata Nagendra Reddy Suda
 
-### AI Ecosystem Architect & MLOps Engineer
-I design, build, and scale production-grade AI ecosystems. My expertise lies at the intersection of robust data engineering, automated MLOps pipelines, and advanced intelligent systems—including autonomous AI agent architectures and neuromorphic computing frameworks. I focus on transforming complex machine learning research into highly reliable, distributed production software.
+### AI Systems, Robotics & MLOps Engineer
+I architect and deploy production-grade AI systems, specialized simulation workflows, and automated MLOps infrastructure. My engineering expertise bridges the gap between deep learning/reinforcement learning research and physical hardware execution. From designing GPU-accelerated simulation pipelines for sim-to-real transfer to deploying robust cloud infrastructure for continuous model monitoring, I focus on building scalable, reliable intelligent systems for industrial automation and robotics.
 
 ---
 
-### 🌟 Technical Specializations
+### 🌟 Technical Focus Areas
 
-* **AI & Agent Ecosystems:** Designing autonomous agent workflows, stateful LLM orchestration, and hardware-efficient Spiking Neural Networks (SNNs).
-* **MLOps & Production Engineering:** Architecting automated end-to-end lifecycles including continuous training loops, model monitoring, robust testing, containerized orchestration (Docker, Kubernetes), and CI/CD pipelines.
-* **Data Engineering Infrastructure:** Engineering scalable, distributed data processing pipelines, optimizing ETL/ELT flows, and managing high-throughput data architecture.
+* **Robotics & Simulation Engineering:** Designing GPU-accelerated physics simulations (Isaac Sim, Gazebo), multi-stage training workflows, and executing zero-shot sim-to-real transfer to physical hardware.
+* **Autonomous AI Systems & Agents:** Building Deep Reinforcement Learning frameworks (PPO, SAC, TD3) for continuous, high-dimensional spaces alongside stateful generative AI automation and autonomous agent workflows.
+* **MLOps & Infrastructure Engineering:** Engineering end-to-end continuous training pipelines, automated evaluation setups, containerized orchestration (Docker, KubeFlow), and scalable cloud architectures (GCP) for parallel processing and live model monitoring.
+* **3D Perception & Vision Systems:** Developing spatial intelligence through point cloud processing (Open3D, PCL), 3D scene understanding, and edge-optimized computer vision pipelines.
 
 ---
 
 ### 💻 Core Technical Suite
 
-* **Languages & Core Dev:** Python, C++, SQL, Java
-* **Machine Learning & Deep Learning:** PyTorch, TensorFlow, Scikit-Learn, Hugging Face
-* **MLOps & Automation:** MLflow, GitHub Actions, Docker, Kubernetes, CI/CD
-* **Data Infrastructure:** Apache Spark, Enterprise Data Modeling, Analytics Engines
+* **Advanced AI & Generative Systems:** Autonomous Agent Architectures, LLMs, RAG Pipelines, Vector Databases, LangChain / LlamaIndex
+* **Simulation & Robotics:** Isaac Sim, Gazebo, ROS2, ROS, MoveIt, Motion Planning, Hardware Integration
+* **Reinforcement Learning & AI:** Deep RL, Policy Gradient Methods (PPO, SAC, TD3), Diffusion Models, Computer Vision, Model Quantization
+* **MLOps, DevOps & CI/CD:** KubeFlow, MLflow, Docker, Jenkins, CI/CD pipelines, Weights & Biases
+* **Cloud Platforms:** GCP, AWS, Microsoft Azure
+* **Data Infrastructure & Analytics:** Apache Spark, ETL Pipelines, Enterprise Data Modeling, Analytics Engines, PowerBI, Tableau
+* **Databases:** MongoDB, PostgreSQL
+* **Languages & Core Dev:** Python (Advanced), C++ (Working Knowledge), SQL
+
 
 ---
 
-### 🛠️ Strategic Engineering Projects
+### 🛠️ Featured Engineering Work
 
 * **[schnitzery-portal](https://github.com/venkatasuda/schnitzery-portal)**
-  *Architected and developed a comprehensive business management and analytics portal focused on secure, multi-tenant branch data orchestration and automated operational reporting.*
-* **Enterprise MLOps Frameworks**
-  *Building resilient pipelines for continuous integration, model versioning, and real-time inference monitoring on edge and cloud infrastructure.*
+  *Architecting and developing a business management and analytical portal engineered for secure multi-tenant data orchestration and automated operational metrics.*
+* **MLOps Benchmark Pipeline**
+  *Engineered an automated evaluation pipeline running parallel training experiments, automated hyperparameter sweeps, and unified performance logging.*
+* **Contact-Rich RL Policy (Sim-to-Real)**
+  *Trained robust PPO/SAC policies in GPU-accelerated environments using extensive domain randomization to achieve successful zero-shot transfer onto physical robotic hardware.*
 
 ---
 
-### 📍 Industry & Location
+### 📍 Location & Professional Network
 
 * **Location:** Stuttgart, Baden-Württemberg, Germany
-* **Collaboration:** Open to technical technical discussions regarding MLOps paradigms, Neuromorphic systems, or Data Strategy.
-* **Professional Network:** [Connect on LinkedIn](https://www.linkedin.com/) *(Insert your link)*
-
-<!--
-**venkatasuda/venkatasuda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Collaboration:** Open to discussions on MLOps infrastructure, physics simulation workflows, or production deployment challenges in robotics.
+* **Professional Network:** [Connect on LinkedIn](https://linkedin.com/in/venkatasuda)
