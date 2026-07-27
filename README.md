@@ -1,6 +1,6 @@
 # Venkata Nagendra Reddy Suda
 
-### AI Systems, Robotics & MLOps Engineer
+### AI Systems & MLOps Engineer
 I architect and deploy production-grade AI systems, specialized simulation workflows, and automated MLOps infrastructure. My engineering expertise bridges the gap between deep learning/reinforcement learning research and physical hardware execution. From designing GPU-accelerated simulation pipelines for sim-to-real transfer to deploying robust cloud infrastructure for continuous model monitoring, I focus on building scalable, reliable intelligent systems for industrial automation and robotics.
 
 ---
